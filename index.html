@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ThumbPro — Nhận eBook "Cài đặt bộ não thứ 2" + dùng thử công cụ làm Thumbnail, tiêu đề &amp; mô tả YouTube miễn phí</title>
+<meta name="description" content="Để lại email — nhận ngay eBook 'Cách cài đặt bộ não thứ 2', link dùng thử ThumbPro miễn phí và lời mời vào nhóm Zalo hỗ trợ. Công cụ Việt tạo tiêu đề, mô tả SEO & thumbnail cho video.">
+<meta property="og:title" content="Nhận eBook + dùng thử ThumbPro miễn phí">
+<meta property="og:description" content="Để lại email: eBook 'Cài đặt bộ não thứ 2' + link dùng thử ThumbPro + nhóm Zalo hỗ trợ.">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --red:#FF2222;--red-d:#CC0000;
+    --gold:#FFCC33;--gold-d:#e0a800;
+    --zalo:#0068FF;
+    --bg:#0b0e13;--panel:#141a23;--panel2:#1c2530;--border:#2a3644;
+    --text:#eef2f6;--muted:#9aa7b6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html,body{margin:0;padding:0;scroll-behavior:smooth;}
+  body{font-family:"Segoe UI",Inter,system-ui,-apple-system,Arial,sans-serif;
+    background:var(--bg);color:var(--text);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:900px;margin:0 auto;padding:0 20px;}
+  .center{text-align:center;}
+  section{padding:54px 0;border-bottom:1px solid var(--border);}
+  h1,h2,h3{line-height:1.22;margin:0 0 16px;font-weight:900;}
+  h2{font-size:clamp(23px,4.6vw,32px);}
+  h3{font-size:1.12rem;}
+  p{margin:0 0 14px;}
+  .hl{color:var(--red);}.hl-g{color:var(--gold);}
+  .muted{color:var(--muted);}.small{font-size:14px;}
+
+  /* ===== NÚT CTA CHÍNH (cuộn tới form) ===== */
+  .btn-cta{display:inline-block;background:var(--red);color:#fff;font-weight:800;font-size:1.2rem;
+    padding:17px 36px;border-radius:12px;text-decoration:none;border:none;cursor:pointer;
+    box-shadow:0 10px 30px rgba(255,0,0,.35);animation:pulse 2.2s infinite;transition:transform .15s ease,background .15s ease;}
+  .btn-cta:hover{background:var(--red-d);transform:translateY(-2px);}
+  .btn-cta small{display:block;font-weight:600;font-size:.8rem;opacity:.92;margin-top:4px;}
+  @keyframes pulse{0%{box-shadow:0 10px 30px rgba(255,0,0,.30),0 0 0 0 rgba(255,34,34,.45);}
+    70%{box-shadow:0 10px 30px rgba(255,0,0,.30),0 0 0 16px rgba(255,34,34,0);}
+    100%{box-shadow:0 10px 30px rgba(255,0,0,.30),0 0 0 0 rgba(255,34,34,0);}}
+  .cta-wrap{text-align:center;margin:26px 0 4px;}
+  .cta-note{color:var(--muted);font-size:14px;text-align:center;margin-top:10px;}
+
+  /* ===== BANNER STICKY ===== */
+  .banner{background:linear-gradient(90deg,var(--red-d),var(--red));color:#fff;text-align:center;
+    font-weight:700;padding:10px 16px;font-size:.92rem;position:sticky;top:0;z-index:999;}
+  .banner a{color:#fff;text-decoration:underline;}
+
+  /* ===== HERO ===== */
+  header{background:radial-gradient(1100px 460px at 50% -12%,#2a0808,transparent),var(--bg);text-align:center;}
+  .brand{display:flex;align-items:center;justify-content:center;gap:12px;padding:20px 0 4px;}
+  .brand img{height:50px;width:auto;}
+  .brand b{font-size:22px;font-weight:900;}.brand b span{color:var(--red);}
+  .hero{padding:22px 0 48px;text-align:center;}
+  .pill{display:inline-block;background:rgba(255,0,0,.12);color:#ff8080;border:1px solid rgba(255,0,0,.35);
+    padding:6px 16px;border-radius:20px;font-size:13px;font-weight:700;margin-bottom:18px;}
+  h1{font-size:clamp(27px,5.6vw,44px);font-weight:900;line-height:1.14;letter-spacing:-.5px;}
+  .lead{font-size:clamp(16px,2.5vw,20px);color:var(--muted);margin:16px auto 0;max-width:720px;}
+
+  /* ===== FORM LEAD MAGNET ===== */
+  .form-card{background:var(--panel2);border:1px solid var(--border);border-radius:18px;
+    padding:28px 24px;max-width:520px;margin:26px auto 0;box-shadow:0 12px 40px rgba(0,0,0,.35);}
+  .form-card h3{font-size:1.15rem;margin-bottom:6px;}
+  .form-card .form-sub{color:var(--muted);font-size:14px;margin-bottom:18px;}
+  .lead-form input{width:100%;padding:14px 16px;border-radius:10px;border:1px solid var(--border);
+    background:#0d1219;color:var(--text);font-size:16px;margin-bottom:12px;font-family:inherit;}
+  .lead-form input:focus{outline:none;border-color:var(--red);}
+  .lead-form button{width:100%;background:var(--red);color:#fff;font-weight:800;font-size:1.15rem;
+    padding:16px;border:none;border-radius:12px;cursor:pointer;box-shadow:0 8px 26px rgba(255,0,0,.35);
+    animation:pulse 2.2s infinite;transition:background .15s ease,transform .15s ease;}
+  .lead-form button:hover{background:var(--red-d);transform:translateY(-2px);}
+  .form-fine{color:var(--muted);font-size:12px;margin-top:12px;text-align:center;}
+  .form-err{color:#ff6b6b;font-size:14px;margin-top:8px;text-align:center;display:none;}
+
+  /* nhận được gì (mini) */
+  .get3{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:22px;}
+  .get3 .g{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 16px;
+    font-size:14px;font-weight:700;display:flex;align-items:center;gap:8px;}
+  .get3 .g .ic{font-size:1.2rem;}
+
+  /* ===== MÀN CẢM ƠN ===== */
+  #thankyou{display:none;background:linear-gradient(180deg,#10202a,#0b0e13);}
+  .ty-card{max-width:560px;margin:0 auto;text-align:center;background:var(--panel2);
+    border:1px solid var(--border);border-radius:18px;padding:34px 26px;}
+  .ty-check{width:64px;height:64px;border-radius:50%;background:var(--gold);color:#1a1a1a;
+    display:flex;align-items:center;justify-content:center;font-size:2rem;font-weight:900;margin:0 auto 16px;}
+  .ty-btns{display:flex;flex-direction:column;gap:12px;margin-top:22px;}
+  .ty-btns a{display:block;font-weight:800;font-size:1.1rem;padding:16px;border-radius:12px;text-decoration:none;}
+  .ty-ebook{background:var(--gold);color:#1a1a1a;}
+  .ty-zalo{background:var(--zalo);color:#fff;}
+  .ty-trial{background:var(--red);color:#fff;}
+
+  /* ===== KHỐI CHUNG ===== */
+  .alt{background:var(--panel);}
+  .pain h2{color:#ff6b6b;}
+  ul.pain-list{list-style:none;}
+  ul.pain-list li{padding:11px 0 11px 34px;position:relative;color:#d7dee6;border-bottom:1px solid var(--border);}
+  ul.pain-list li:last-child{border:none;}
+  ul.pain-list li::before{content:"✕";position:absolute;left:4px;top:11px;color:#ff5a5a;font-weight:900;}
+  .bridge{background:linear-gradient(180deg,#161d27,#0f141b);}
+  .bridge .big{font-size:clamp(20px,3.4vw,26px);font-weight:800;}
+  .story-box{display:flex;gap:26px;align-items:center;flex-wrap:wrap;}
+  .story-badge{flex:0 0 200px;width:200px;height:200px;border-radius:20px;background:var(--panel2);
+    border:1px solid var(--border);display:flex;align-items:center;justify-content:center;padding:22px;text-align:center;}
+  .story-badge img{height:64px;width:auto;margin:0 auto 10px;}
+  .story-text{flex:1;min-width:260px;}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+  .step-card{background:var(--panel2);border:1px solid var(--border);border-radius:14px;padding:24px 18px;text-align:center;}
+  .step-num{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;
+    background:var(--red);color:#fff;font-weight:900;font-size:1.15rem;margin-bottom:12px;}
+  ul.ben{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:4px 26px;}
+  ul.ben li{padding:11px 0 11px 32px;position:relative;border-bottom:1px solid var(--border);}
+  ul.ben li::before{content:"✔";position:absolute;left:0;top:11px;color:var(--red);font-weight:900;}
+
+  /* nhận được gì (đầy đủ, thay bonus stacking) */
+  .stack .item{display:flex;gap:16px;align-items:flex-start;background:var(--panel2);border:1px solid var(--border);
+    border-left:4px solid var(--gold);border-radius:12px;padding:18px 20px;margin-bottom:14px;}
+  .stack .item .num{flex:0 0 40px;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#1a1a1a;
+    font-weight:900;display:flex;align-items:center;justify-content:center;}
+  .stack .item .free{color:var(--gold);font-weight:800;white-space:nowrap;}
+
+  /* bảng giá (thông tin) */
+  .price{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:12px;}
+  .pbox{background:var(--panel2);border:1px solid var(--border);border-radius:16px;padding:24px 20px;text-align:center;display:flex;flex-direction:column;}
+  .pbox.pop{border-color:var(--gold);box-shadow:0 0 0 2px rgba(255,204,51,.25);position:relative;}
+  .pbox .tag{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--gold);color:#1a1a1a;
+    font-size:12px;font-weight:800;padding:4px 14px;border-radius:20px;white-space:nowrap;}
+  .pbox .pname{font-weight:800;font-size:1.05rem;letter-spacing:.3px;}
+  .pbox .pprice{font-size:2rem;font-weight:900;margin:8px 0 2px;}
+  .pbox .pprice span{font-size:.9rem;font-weight:600;color:var(--muted);}
+  .pbox ul{list-style:none;text-align:left;margin:14px 0 4px;font-size:.95rem;}
+  .pbox ul li{padding:6px 0 6px 24px;position:relative;color:#d7dee6;}
+  .pbox ul li::before{content:"✓";position:absolute;left:0;color:var(--gold-d);font-weight:900;}
+  .token-note{margin-top:20px;background:var(--panel2);border:1px dashed var(--border);border-radius:12px;padding:16px;text-align:center;}
+  .token-note b{color:var(--gold);}
+
+  /* bảo đảm */
+  .guarantee{background:var(--panel);text-align:center;}
+  .badge{width:140px;height:140px;border-radius:50%;background:var(--gold);color:#1a1a1a;display:flex;
+    flex-direction:column;align-items:center;justify-content:center;margin:0 auto 22px;border:6px solid var(--gold-d);
+    font-weight:900;text-align:center;line-height:1.15;padding:10px;}
+  .badge .b-big{font-size:1.4rem;}
+  .g-list{max-width:600px;margin:0 auto;text-align:left;list-style:none;}
+  .g-list li{padding:9px 0 9px 32px;position:relative;}
+  .g-list li::before{content:"✓";position:absolute;left:0;color:var(--gold-d);font-weight:900;font-size:1.15rem;}
+
+  .scarcity{background:linear-gradient(180deg,#20090b,#12060a);text-align:center;}
+  .scarcity h2{color:#ff8a8a;}
+  .ps p{font-size:1.02rem;}.ps .ps-label{color:var(--red);font-weight:900;}
+
+  footer{padding:40px 20px 110px;text-align:center;color:var(--muted);font-size:13px;border:none;}
+  footer .fbrand{color:#fff;font-weight:700;display:block;margin-bottom:8px;}
+  footer a{color:var(--gold);text-decoration:none;}
+
+  .cta-float{display:none;}
+  @media (max-width:768px){
+    section{padding:38px 0;}
+    ul.ben{grid-template-columns:1fr;}
+    .steps{grid-template-columns:1fr;}
+    .price{grid-template-columns:1fr;}
+    .story-box{flex-direction:column;text-align:center;}
+    .story-badge{margin:0 auto;}
+    .btn-cta{width:100%;font-size:1.05rem;padding:16px 22px;}
+    .cta-float{display:block;position:fixed;bottom:0;left:0;width:100%;z-index:1000;
+      background:rgba(11,14,19,.96);border-top:1px solid var(--border);padding:10px 14px;backdrop-filter:blur(6px);}
+    .cta-float a{display:block;background:var(--red);color:#fff;text-align:center;font-weight:800;
+      padding:14px;border-radius:10px;text-decoration:none;}
+    footer{padding-bottom:96px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== BANNER STICKY ===== -->
+<div class="banner">
+  🎁 MIỄN PHÍ: eBook <b>"Cài đặt bộ não thứ 2"</b> + dùng thử ThumbPro — chỉ cần để lại email ·
+  <a href="#dangky">Nhận ngay →</a>
+</div>
+
+<!-- ===== HERO + FORM LEAD MAGNET ===== -->
+<header>
+  <div class="brand">
+    <img src="logo-thumbpro.png" alt="ThumbPro" onerror="this.style.display='none'">
+    <b>Thumb<span>Pro</span></b>
+  </div>
+  <div class="wrap hero">
+    <span class="pill">Dành cho người làm YouTube &amp; TikTok muốn video được bấm vào nhiều hơn</span>
+    <h1>Nhận eBook <span class="hl">"Cách cài đặt bộ não thứ 2"</span> + dùng thử công cụ ra <span class="hl">tiêu đề, mô tả SEO &amp; thumbnail</span> trong 1 phút — miễn phí</h1>
+    <p class="lead">Để lại email, anh/chị nhận ngay eBook hướng dẫn cài đặt "bộ não thứ 2", link dùng thử <b>ThumbPro</b> và lời mời vào nhóm Zalo hỗ trợ. Không cần thẻ, không mất phí.</p>
+
+    <!-- FORM -->
+    <div class="form-card" id="dangky">
+      <h3>👉 Để lại email để nhận trọn bộ</h3>
+      <p class="form-sub">eBook + link dùng thử + nhóm Zalo hỗ trợ — gửi ngay tới hộp thư của anh/chị.</p>
+      <form class="lead-form" id="leadForm" novalidate>
+        <input type="text" id="leadName" name="name" placeholder="Tên của anh/chị" autocomplete="name">
+        <input type="email" id="leadEmail" name="email" placeholder="Email của anh/chị *" autocomplete="email" required>
+        <button type="submit">Nhận eBook + dùng thử miễn phí</button>
+        <div class="form-err" id="formErr">Anh/chị vui lòng nhập email hợp lệ.</div>
+      </form>
+      <p class="form-fine">Chúng tôi chỉ dùng email để gửi eBook, link dùng thử và cập nhật ThumbPro. Không spam, có thể hủy nhận bất cứ lúc nào.</p>
+    </div>
+
+    <div class="get3">
+      <div class="g"><span class="ic">📘</span> eBook "Bộ não thứ 2"</div>
+      <div class="g"><span class="ic">🚀</span> Dùng thử ThumbPro 0đ</div>
+      <div class="g"><span class="ic">💬</span> Nhóm Zalo hỗ trợ</div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== MÀN CẢM ƠN (ẩn tới khi submit) ===== -->
+<section id="thankyou">
+  <div class="wrap">
+    <div class="ty-card">
+      <div class="ty-check">✓</div>
+      <h2>Cảm ơn anh/chị! 🎉</h2>
+      <p class="muted">eBook <b style="color:#fff">"Cách cài đặt bộ não thứ 2"</b> của anh/chị đã sẵn sàng. Anh/chị tải ngay và tham gia nhóm Zalo để được hỗ trợ:</p>
+      <div class="ty-btns">
+        <a class="ty-ebook" id="tyEbook" href="#" target="_blank" rel="noopener">📘 Tải eBook "Cách cài đặt bộ não thứ 2"</a>
+        <a class="ty-zalo" id="tyZalo" href="#" target="_blank" rel="noopener">💬 Vào nhóm Zalo hỗ trợ</a>
+        <a class="ty-trial" id="tyTrial" href="https://buy.thumbpro.vn" target="_blank" rel="noopener">🚀 Dùng thử ThumbPro tại buy.thumbpro.vn</a>
+      </div>
+      <p class="muted small" style="margin-top:16px;">📩 Hướng dẫn dùng thử chi tiết cũng đang được gửi tới <b style="color:#fff">email của anh/chị</b> — theo dõi hộp thư trong ít phút tới nhé.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== KHỐI 4: NỖI ĐAU ===== -->
+<section class="pain alt">
+  <div class="wrap">
+    <h2>Anh/chị có đang mất cả buổi tối chỉ để một video "trông cho ổn"?</h2>
+    <ul class="pain-list">
+      <li>Ngồi mãi không nghĩ ra tiêu đề nào cho "đắt", cho người ta chịu bấm vào.</li>
+      <li>Thumbnail tự làm nhìn nghiệp dư — video nội dung hay mà ít người click.</li>
+      <li>Không biết viết mô tả sao cho chuẩn SEO, kênh mãi không được đề xuất.</li>
+      <li>Thuê designer thì vừa tốn tiền vừa chờ lâu, sửa tới sửa lui từng cái.</li>
+      <li>Công cụ nước ngoài thì khó, toàn tiếng Anh, lại bắt tự nhập "API key".</li>
+    </ul>
+    <p class="muted">Nghe quen không? Anh/chị làm nội dung tốt nhưng <b style="color:#fff">bị chôn vùi</b> chỉ vì cái vỏ ngoài chưa đủ hút mắt.</p>
+  </div>
+</section>
+
+<!-- ===== KHỐI 5: BẮC CẦU ===== -->
+<section class="bridge center">
+  <div class="wrap">
+    <p class="big">Việc khó nhất — nghĩ tiêu đề, viết mô tả, làm thumbnail — giờ gói gọn trong <span class="hl-g">một nút bấm</span>.</p>
+    <p class="muted" style="max-width:720px;margin:0 auto;">Giới thiệu <b style="color:#fff">ThumbPro</b> — công cụ Việt dán nội dung vào là ra ngay đủ bộ tiêu đề, mô tả SEO và thumbnail cho video, để anh/chị dồn thời gian vào điều quan trọng nhất: <b style="color:#fff">làm nội dung hay hơn</b>.</p>
+  </div>
+</section>
+
+<!-- ===== KHỐI 6: CÂU CHUYỆN NGUỒN GỐC ===== -->
+<section class="story">
+  <div class="wrap">
+    <h2>Vì sao ThumbPro ra đời</h2>
+    <div class="story-box">
+      <div class="story-badge">
+        <div>
+          <img src="logo-thumbpro.png" alt="ThumbPro" onerror="this.style.display='none'">
+          <div style="font-weight:800;color:#fff;">Một sản phẩm của<br><span class="hl">VINATAT</span></div>
+        </div>
+      </div>
+      <div class="story-text">
+        <p>ThumbPro là sản phẩm của <b>VINATAT</b> — tập đoàn 3 mảng (du lịch · đào tạo · trung tâm tiếng Anh Camkey English), do Chủ tịch <b>Mai Tiến Tần</b> sáng lập.</p>
+        <p>Với 19 thương hiệu tự sản xuất nội dung mỗi ngày, chúng tôi thấm nỗi khổ "làm content mà chết ở khâu tiêu đề &amp; thumbnail". Thuê ngoài thì đắt và chậm, tự làm thì mất cả buổi. Nên chúng tôi tự dựng ThumbPro — <b style="color:#fff">làm cho chính mình dùng trước</b>, rồi mở cho người làm nội dung Việt cùng dùng.</p>
+        <p class="muted small">Sản phẩm đã chạy thật — đăng ký là dùng được ngay trên trình duyệt, không cài đặt.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== KHỐI 7: CƠ CHẾ 3 BƯỚC ===== -->
+<section class="alt">
+  <div class="wrap">
+    <h2 class="center">ThumbPro làm việc thay anh/chị như thế nào</h2>
+    <div class="steps">
+      <div class="step-card"><span class="step-num">1</span><h3>Dán nội dung</h3><p class="muted">Dán vài dòng mô tả video — dù lộn xộn cũng được. Không cần viết chỉn chu.</p></div>
+      <div class="step-card"><span class="step-num">2</span><h3>Bấm 1 nút</h3><p class="muted">ThumbPro tự phân tích và tạo đủ bộ: 10 tiêu đề, mô tả SEO và thumbnail.</p></div>
+      <div class="step-card"><span class="step-num">3</span><h3>Chọn &amp; tải về</h3><p class="muted">Chọn tiêu đề ưng ý, chỉnh nhẹ thumbnail rồi tải về — xong trong chưa tới 1 phút.</p></div>
+    </div>
+    <div class="cta-wrap"><a class="btn-cta" href="#dangky">Nhận eBook + dùng thử miễn phí<small>eBook + link dùng thử + nhóm Zalo · 0đ</small></a></div>
+  </div>
+</section>
+
+<!-- ===== KHỐI 9: LỢI ÍCH ===== -->
+<section>
+  <div class="wrap">
+    <h2>Với ThumbPro, anh/chị sẽ…</h2>
+    <ul class="ben">
+      <li>Có ngay <b>10 tiêu đề giật tít</b> dùng câu hook, đếm sẵn ký tự — bấm là copy.</li>
+      <li>Nhận <b>mô tả chuẩn SEO</b> kèm hashtag &amp; mốc thời gian, giúp kênh dễ được đề xuất hơn.</li>
+      <li>Tạo <b>thumbnail phong cách kênh triệu view</b>: phối đỏ–trắng, khoanh điểm nhấn, ít chữ to rõ.</li>
+      <li>Ghép <b>mặt chính chủ đã tách nền</b> lên cảnh — không cần biết Photoshop.</li>
+      <li>Làm <b>đủ bộ trong chưa tới 1 phút</b>, thay vì mất cả buổi tối cho một video.</li>
+      <li>Dùng <b>giao diện tiếng Việt</b>, chạy thẳng trên trình duyệt, không cài đặt.</li>
+      <li>Không phải nhập "API key" hay hiểu kỹ thuật gì — <b>ai cũng dùng được</b>.</li>
+      <li>Dồn thời gian tiết kiệm được để <b>quay và dựng nội dung hay hơn</b>.</li>
+    </ul>
+    <p class="muted small">ThumbPro giúp video của anh/chị lên hình chuyên nghiệp hơn và tăng cơ hội được người xem bấm vào — kết quả cuối cùng vẫn phụ thuộc vào nội dung và tệp khán giả của mỗi kênh.</p>
+  </div>
+</section>
+
+<!-- ===== KHỐI 11: ĐỂ EMAIL — NHẬN GÌ (lead magnet stack) ===== -->
+<section class="alt">
+  <div class="wrap">
+    <h2>Để lại email hôm nay, anh/chị nhận trọn bộ</h2>
+    <div class="stack">
+      <div class="item">
+        <div class="num">1</div>
+        <div style="flex:1">
+          <h3>📘 eBook "Cách cài đặt bộ não thứ 2"</h3>
+          <p class="muted small" style="margin:0">Hướng dẫn dựng hệ thống lưu trữ &amp; sản xuất ý tưởng nội dung, để không bao giờ cạn đề tài — nền tảng cho người làm YouTube/TikTok bền lâu.</p>
+        </div>
+        <div class="free">MIỄN PHÍ</div>
+      </div>
+      <div class="item">
+        <div class="num">2</div>
+        <div style="flex:1">
+          <h3>🚀 Link dùng thử ThumbPro</h3>
+          <p class="muted small" style="margin:0">Trải nghiệm ngay công cụ ra tiêu đề, mô tả SEO &amp; thumbnail — 2 ảnh/ngày, không cần thẻ, tại buy.thumbpro.vn.</p>
+        </div>
+        <div class="free">MIỄN PHÍ</div>
+      </div>
+      <div class="item">
+        <div class="num">3</div>
+        <div style="flex:1">
+          <h3>💬 Lời mời vào nhóm Zalo hỗ trợ</h3>
+          <p class="muted small" style="margin:0">Nơi được hướng dẫn dùng ThumbPro, xin mẫu tiêu đề/thumbnail, và cập nhật tính năng mới sớm nhất.</p>
+        </div>
+        <div class="free">MIỄN PHÍ</div>
+      </div>
+    </div>
+    <div class="cta-wrap"><a class="btn-cta" href="#dangky">Để lại email — nhận trọn bộ<small>eBook + dùng thử + nhóm Zalo · 0đ</small></a></div>
+  </div>
+</section>
+
+<!-- ===== KHỐI 10 + 12: BẢNG GIÁ (thông tin, để khách hiểu giá trị) ===== -->
+<section>
+  <div class="wrap">
+    <h2 class="center">Sau khi dùng thử, nếu thích — đây là các gói</h2>
+    <p class="center muted" style="margin-top:-4px;">Viết tiêu đề &amp; mô tả SEO <b style="color:#fff">luôn miễn phí</b>. Token chỉ dùng khi tạo ảnh thumbnail. Anh/chị cứ bắt đầu 0đ, nâng cấp khi cần.</p>
+    <div class="price">
+      <div class="pbox">
+        <div class="pname">FREE</div><div class="pprice">0đ</div>
+        <ul><li>2 ảnh/ngày</li><li>Ảnh tiêu chuẩn</li><li>Tiêu đề &amp; mô tả SEO không giới hạn</li><li>Có watermark</li></ul>
+      </div>
+      <div class="pbox pop">
+        <span class="tag">★ PHỔ BIẾN NHẤT</span>
+        <div class="pname">PRO</div><div class="pprice">249k<span>/tháng</span></div>
+        <ul><li>~20 ảnh CAO hoặc tới ~300 ảnh thường/tháng</li><li>Tối đa 10 ảnh/ngày</li><li><b>Bỏ watermark</b></li><li>Tách nền ảnh</li><li>Lưu lịch sử tạo</li></ul>
+      </div>
+      <div class="pbox">
+        <div class="pname">ENTERPRISE</div><div class="pprice">999k<span>/tháng</span></div>
+        <ul><li>~83 ảnh CAO hoặc tới ~1.500 ảnh thường/tháng</li><li>Tối đa 50 ảnh/ngày</li><li>URL riêng cho tổ chức</li><li>Phân quyền admin/thành viên</li></ul>
+      </div>
+    </div>
+    <div class="token-note">
+      Hoặc mua thêm token <b>không hết hạn</b>: 2 triệu token <b>99k</b> · 5 triệu token <b>249k</b> · 14 triệu token <b>699k</b>.
+    </div>
+  </div>
+</section>
+
+<!-- ===== KHỐI 13: KHÔNG RỦI RO ===== -->
+<section class="guarantee">
+  <div class="wrap">
+    <div class="badge"><span class="b-big">0đ</span><span>KHÔNG<br>RỦI RO</span></div>
+    <h2>Để lại email hoàn toàn không rủi ro</h2>
+    <ul class="g-list">
+      <li><b>Quà miễn phí thật</b> — eBook + link dùng thử gửi ngay tới email.</li>
+      <li><b>Không cần thẻ</b> — dùng thử ThumbPro 0đ, không tự động trừ tiền.</li>
+      <li><b>Không spam</b> — chỉ gửi nội dung hữu ích, hủy nhận bất cứ lúc nào.</li>
+      <li><b>Không cài đặt</b> — ThumbPro chạy thẳng trên trình duyệt, tiếng Việt.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== KHỐI 14: KHAN HIẾM MỀM (TRUNG THỰC) ===== -->
+<section class="scarcity">
+  <div class="wrap">
+    <h2>ThumbPro vừa ra mắt — vào sớm để giữ đặc quyền người dùng đầu</h2>
+    <p class="muted" style="max-width:680px;margin:0 auto 8px;">Người vào nhóm những ngày đầu được <b style="color:#fff">trải nghiệm tính năng mới sớm nhất</b>, được hỗ trợ trực tiếp và góp ý để công cụ ngày càng hợp người làm nội dung Việt.</p>
+    <p class="muted small">Chúng tôi không đặt đồng hồ đếm ngược giả. Chỉ đơn giản: để email sớm, anh/chị càng sớm có eBook và bắt đầu tiết kiệm thời gian cho mỗi video.</p>
+  </div>
+</section>
+
+<!-- ===== KHỐI 15: CTA CHÍNH ===== -->
+<section class="center alt">
+  <div class="wrap">
+    <h2>Nhận eBook "Bộ não thứ 2" + dùng thử ThumbPro — ngay bây giờ</h2>
+    <p class="lead" style="margin-bottom:20px;">Chỉ mất vài chục giây để lại email. Quà và link dùng thử gửi tới hộp thư ngay.</p>
+    <div class="cta-wrap"><a class="btn-cta" href="#dangky">Để lại email — nhận trọn bộ miễn phí<small>eBook + dùng thử + nhóm Zalo</small></a></div>
+  </div>
+</section>
+
+<!-- ===== KHỐI 16: P.S. ===== -->
+<section class="ps">
+  <div class="wrap">
+    <p><span class="ps-label">P.S.</span> — Ngay cả khi chưa cần tới ThumbPro, riêng eBook "Cách cài đặt bộ não thứ 2" đã đủ giúp anh/chị không bao giờ cạn ý tưởng nội dung. Để lại email — nhận cả eBook lẫn công cụ, hoàn toàn miễn phí.</p>
+    <div class="cta-wrap"><a class="btn-cta" href="#dangky">Nhận eBook + dùng thử miễn phí</a></div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <span class="fbrand">ThumbPro — The Best Thumbnail YouTube · một sản phẩm của VINATAT</span>
+  <p>Công ty TNHH Du lịch và Công nghệ Việt Nam (VINATAT)</p>
+  <p><a href="https://buy.thumbpro.vn">Dùng thử ThumbPro tại buy.thumbpro.vn →</a></p>
+  <p>© 2026 VINATAT. Mọi quyền được bảo lưu.</p>
+</footer>
+
+<div class="cta-float"><a href="#dangky">🎁 Nhận eBook + dùng thử miễn phí</a></div>
+
+<script>
+/* =====================================================================
+   CẤU HÌNH — CHỈ CẦN THAY 2 GIÁ TRỊ SAU LÀ TRANG CHẠY HOÀN CHỈNH
+   ===================================================================== */
+var CONFIG = {
+  // Link nhóm Zalo hỗ trợ:
+  zaloGroupUrl: "https://zalo.me/g/jxrajuq2l3gsa5zqwzjp",
+
+  // Link tải eBook "Cách cài đặt bộ não thứ 2":
+  ebookUrl: "https://s.vinatat.vn/jqvixj5629",
+
+  // Link dùng thử:
+  trialUrl: "https://buy.thumbpro.vn",
+
+  // GETRESPONSE — dán "campaign token" (mã list) để email tự vào GetResponse + kích hoạt chuỗi email.
+  //   Lấy tại: GetResponse > Danh sách (Lists) > token của list muốn nhận lead.
+  //   Đây là mã CÔNG KHAI (hiện trong mọi web form GetResponse), KHÔNG phải API key bí mật.
+  //   Khi còn để trống: form vẫn hiện màn cảm ơn + tải eBook, nhưng email CHƯA vào GetResponse.
+  getResponse: {
+    action: "https://app.getresponse.com/add_subscriber.html",
+    campaignToken: "PASTE_GETRESPONSE_CAMPAIGN_TOKEN"
+  }
+};
+/* ===================================================================== */
+
+(function () {
+  var form = document.getElementById("leadForm");
+  var emailEl = document.getElementById("leadEmail");
+  var nameEl = document.getElementById("leadName");
+  var errEl = document.getElementById("formErr");
+  var thankyou = document.getElementById("thankyou");
+  var tyZalo = document.getElementById("tyZalo");
+  var tyTrial = document.getElementById("tyTrial");
+  var tyEbook = document.getElementById("tyEbook");
+
+  // Gắn link vào màn cảm ơn
+  tyTrial.href = CONFIG.trialUrl;
+  tyEbook.href = (CONFIG.ebookUrl && CONFIG.ebookUrl.indexOf("PASTE_") !== 0) ? CONFIG.ebookUrl : "#";
+  tyZalo.href = (CONFIG.zaloGroupUrl && CONFIG.zaloGroupUrl.indexOf("PASTE_") !== 0) ? CONFIG.zaloGroupUrl : "#";
+
+  function validEmail(v) {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+  }
+
+  function sendToGetResponse(email, name) {
+    // Không có campaign token -> bỏ qua gửi (chế độ demo).
+    if (!CONFIG.getResponse.campaignToken ||
+        CONFIG.getResponse.campaignToken.indexOf("PASTE_") === 0) {
+      console.warn("[ThumbPro] Chưa gắn GetResponse campaign token — email KHÔNG được lưu. Hãy điền CONFIG.getResponse.campaignToken.");
+      return;
+    }
+    var body = "campaign_token=" + encodeURIComponent(CONFIG.getResponse.campaignToken) +
+               "&email=" + encodeURIComponent(email) +
+               "&name=" + encodeURIComponent(name || "");
+    // Gửi kiểu fire-and-forget (không đọc phản hồi) để giữ khách lại trang.
+    fetch(CONFIG.getResponse.action, {
+      method: "POST",
+      mode: "no-cors",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: body
+    }).catch(function () { /* im lặng, vẫn hiện cảm ơn */ });
+  }
+
+  function showThankYou() {
+    thankyou.style.display = "block";
+    // đưa khách tới màn cảm ơn
+    thankyou.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var email = (emailEl.value || "").trim();
+    var name = (nameEl.value || "").trim();
+    if (!validEmail(email)) {
+      errEl.style.display = "block";
+      emailEl.focus();
+      return;
+    }
+    errEl.style.display = "none";
+    sendToGetResponse(email, name);
+    // Lưu tạm để tránh hỏi lại nếu khách F5
+    try { localStorage.setItem("thumbpro_lead", email); } catch (_) {}
+    showThankYou();
+  });
+})();
+</script>
+
+</body>
+</html>
